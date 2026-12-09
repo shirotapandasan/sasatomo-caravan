@@ -7,7 +7,7 @@ export async function onRequest({ request, next }) {
   if (KEEP.has(u.pathname)) return next();
   let path = u.pathname;
 
-  // 下見の枝（<枝>.sasatomo-caravan.pages.dev）は 下見のササノハへ
+  // 下見の枝（<枝>.sasatomo-caravan.pages.dev）は 下見のゲーム箱へ
   const base = /^[a-z0-9-]+\.sasatomo-caravan\.pages\.dev$/.test(u.hostname)
     ? 'https://preview.shirota-gamebako.pages.dev/caravan' : NEW_BASE;
   if (path === '/op' || path === '/op.html') path = '/op.html';
