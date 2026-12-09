@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>笹友キャラバンは引っ越しました｜ササノハランド</title>
+<title>笹友キャラバンは引っ越しました｜シロタのゲーム箱</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://sasanoha-land.pages.dev/games/caravan/">
-<meta http-equiv="refresh" content="8;url=https://sasanoha-land.pages.dev/games/caravan/">
+<link rel="canonical" href="https://shirota-gamebako.pages.dev/caravan/">
+<meta http-equiv="refresh" content="8;url=https://shirota-gamebako.pages.dev/caravan/">
 <style>
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff8ea;color:#2b2b2b;
   font-family:"Hiragino Sans","Yu Gothic UI",sans-serif;text-align:center;padding:24px;
@@ -20,18 +20,18 @@ a{color:#079C15;font-weight:700}
   <p style="font-size:40px;margin:0">🎋</p>
   <h1 style="font-size:20px"><span class="nb">笹友キャラバンは</span><span class="nb">引っ越しました</span></h1>
   <p id="msg"><budoux-ja>セーブを持ったまま 新しい場所へ移ります。</budoux-ja></p>
-  <p><a id="go" href="https://sasanoha-land.pages.dev/games/caravan/">新しい場所で遊ぶ</a></p>
+  <p><a id="go" href="https://shirota-gamebako.pages.dev/caravan/">新しい場所で遊ぶ</a></p>
 </main>
 <script src="budoux-ja.min.js"></script>
 <script>
-/* 笹友キャラバンの引っ越し（2026-12-10）：sasatomo-caravan.pages.dev → sasanoha-land.pages.dev/games/caravan/
+/* 笹友キャラバンの引っ越し（2026-12-10）：sasatomo-caravan.pages.dev → shirota-gamebako.pages.dev/caravan/
    セーブはブラウザの中にあり 場所が変わると読めなくなるので ここで読んで #move= に入れて 新しい場所へ渡す。
    #（ハッシュ）の後ろはサーバーへ送られない。新しい場所が写したら すぐアドレスから消す。
    クラウドセーブのあいことば（caravanCloud）は渡さない。なまえとあいことばで つなぎ直せる */
 (function () {
-  var NEW = 'https://sasanoha-land.pages.dev/games/caravan/';
+  var NEW = 'https://shirota-gamebako.pages.dev/caravan/';
   // 下見の枝で試すときは 下見の場所へ
-  if (/^[a-z0-9-]+\.sasatomo-caravan\.pages\.dev$/.test(location.hostname)) NEW = 'https://games.sasanoha-land.pages.dev/games/caravan/';
+  if (/^[a-z0-9-]+\.sasatomo-caravan\.pages\.dev$/.test(location.hostname)) NEW = 'https://preview.shirota-gamebako.pages.dev/caravan/';
   var K = 'sasatomo-caravan-v1';
   function go(h) { location.replace(NEW + (h || '')); }
   // 前のオフライン保存（サービスワーカーとキャッシュ）を片付ける。古いゲームが出つづけないように

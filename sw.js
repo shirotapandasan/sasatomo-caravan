@@ -1,4 +1,4 @@
-// 笹友キャラバンは https://sasanoha-land.pages.dev/games/caravan/ へ引っ越した（2026-12-10）。
+// 笹友キャラバンは https://shirota-gamebako.pages.dev/caravan/ へ引っ越した（2026-12-10）。
 // 前のオフライン保存が古いゲームを出しつづけないように このサービスワーカーは自分を片付けて消える。
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
